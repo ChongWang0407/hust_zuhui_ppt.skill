@@ -19,8 +19,10 @@ Build polished, fully editable 16:9 academic presentation decks (`13.333 × 7.5 
   - Provides the classic HUST **简约封面** (`1_标题幻灯片`), Content master layout (`1_节标题` with top-right HUST emblem, top-left slanted bars, horizontal divider, and faint watermark), **简约尾页** (`2_标题幻灯片`), and 12 layout archetypes.
 - **Finalized 3-Tier Density Benchmark**: [resources/三档密度对比验证.pptx](./resources/三档密度对比验证.pptx) + visual snapshots in [resources/tier_previews/](./resources/tier_previews/)
   - Visually defines the exact spacing, typography scale, and information density of **简约** (`minimalist_1..3.png`), **适中** (`balanced_1..3.png`), and **充实** (`comprehensive_1..3.png`).
+- **Additional Page Layout Visual Gallery**: [resources/layout_previews/](./resources/layout_previews/)
+  - Contains 9 additional distinct academic layout PNGs (`01_toc_outline.png` through `09_schedule_gantt.png`) covering TOC, Background Flow, Math/Method, Task Decomposition, Roadmap, 3 Experimental Result layouts, and Gantt Schedule.
   - **Layout & Density Reference Only**: 所有内置参考 PPT 与样图中的排版结构**仅供参考**，必须根据用户实际要呈现的内容逻辑灵活调整结构，切勿机械照搬。
-  - **Fictional / Example Content Warning**: 内置参考 PPT 中的文字、论文标题、数据、公式与图表**均为示例，没有任何内容参考价值**，生成新 PPT 时**严禁**复用、照搬或引用。
+  - **Fictional / Example Content Warning**: 内置参考 PPT 与样图中的文字、论文标题、数据、公式与图表**均为示例，没有任何内容参考价值**，生成新 PPT 时**严禁**复用、照搬或引用。
 - **Pretty Cover & Ending (`美观封面` 标准)**: [resources/华中科技大学美观封面.pptx](./resources/华中科技大学美观封面.pptx)
   - Used for **both Cover and Ending** when the user selects **美观封面** (copy directly into Slide 1 and the last slide, updating only the title/subtitle/presenter/date text boxes; for the Ending slide, set the main title to `感谢各位倾听，敬请指导！`).
 - **Reusable Builder Kit**: [scripts/ppt_kit.py](./scripts/ppt_kit.py)
@@ -52,6 +54,6 @@ Before generating any PPT, if the user has not already specified both choices, *
 ## Standard Execution Workflow
 
 1. **Confirm Choices**: Confirm density tier (`简约` / `适中` / `充实`) and cover style (`美观封面` / `简约封面`).
-2. **Visual Density Calibration**: Briefly inspect 1–2 matching PNGs from `./resources/tier_previews/` for the chosen tier and consult [references/layout_catalog.md](./references/layout_catalog.md) so spacing and density match 1:1.
+2. **Visual Density & Layout Calibration**: Inspect 1–2 matching PNGs from `./resources/tier_previews/` to calibrate density (`简约` / `适中` / `充实`), and pick diverse page skeletons from `./resources/layout_previews/` + [references/layout_catalog.md](./references/layout_catalog.md) so consecutive slides vary cleanly while adapting to the chosen density tier.
 3. **Generate PPTX**: Build via Python + `scripts/ppt_kit.py`, apply the chosen cover/ending template, populate strictly with the user's real content, and run `ppt_kit.audit_presentation(prs)` confirming `periods == 0` and `cn_italic == 0`.
 4. **Mandatory Visual QA**: Render all slides to PNG via `scripts/render_preview.ps1`, visually inspect every slide for zero overflow/overlap/orphan wraps, polish any defects, and deliver the final `.pptx`.

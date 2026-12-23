@@ -18,7 +18,8 @@ hust_zuhui_ppt.skill/
 │   ├── HUST_模板.pptx               # 简约封面/带校徽内容母版与 12 套版式结构参考
 │   ├── 华中科技大学美观封面.pptx      # 美观封面与尾页模板（封面和尾页共用）
 │   ├── 三档密度对比验证.pptx         # 简约 / 适中 / 充实三档定稿密度基准
-│   └── tier_previews/              # 三档代表页 PNG 样图（供 Agent 视觉直读对齐密度）
+│   ├── tier_previews/              # 三档代表页 PNG 样图（用于校准密度与留白）
+│   └── layout_previews/            # 9 种扩展学术版式 PNG 样图（目录/公式/路线/三类实验/甘特图等）
 ├── references/
 │   └── layout_catalog.md           # 配色色号、三档密度标准与版式路由手册
 └── scripts/
