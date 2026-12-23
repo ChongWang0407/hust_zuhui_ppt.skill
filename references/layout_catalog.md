@@ -39,7 +39,19 @@
 - **Content Safe Area**: `x=0.26..13.07` (`W=12.81 in`), `y=0.86..6.64`
 - **Bottom Synthesis Banner**: `x=0.26, y=6.76, w=12.81, h=0.50` (`13.5 pt` Bold White)
 
-## 3. 12 Canonical Content Layout Archetypes
+## 3. 12 Canonical Content Layout Archetypes (with Visual Previews)
+
+- **Density Calibration Previews (`resources/tier_previews/`)**: `minimalist_1..3.png`, `balanced_1..3.png`, `comprehensive_1..3.png`
+- **Additional Layout Skeleton Previews (`resources/layout_previews/`)**:
+  - `01_toc_outline.png` — Academic TOC / Outline
+  - `02_background_flow.png` — Background & Causal Flow
+  - `03_method_math.png` — Core Method & Math Formulation
+  - `04_task_decomposition.png` — Task Decomposition (Parent + 4-Col Sub-Tasks)
+  - `05_roadmap_milestones.png` — Technical Roadmap & Circular Milestones
+  - `06_results_dual_charts.png` — Experimental Results A (Metrics + Dual Native Charts)
+  - `07_results_ablation_robust.png` — Experimental Results B (Ablation Table + Vertical Ribbons + Robustness Chart)
+  - `08_results_3col_deploy.png` — Experimental Results C (3-Column Comparative Validation)
+  - `09_schedule_gantt.png` — Research Schedule / Quarterly Gantt Chart
 
 1. **Paper Front-Page Showcase (`论文首页展示页`)**: Left 3-layer realistic paper front-page mockup (masthead, title, authors, 2-col abstract + equation + mini figure + floating `SCI Q1` badge) + Right title banner, 3 numbered reading cards, and 3 KPI tiles. Best placed as Slide 2 for paper-reading reports.
 2. **Academic TOC / Outline (`汇报提纲页`)**: Left full-height deep navy TOC sidebar + Right 4 horizontal chevron-numbered chapter strips with sub-topic pills.
